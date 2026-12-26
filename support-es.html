@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aletra — Soporte</title>
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+         max-width: 46rem; margin: 0 auto; padding: 2rem 1.25rem 4rem;
+         line-height: 1.65; color: #1c1c1e; background: #fff; }
+  h1 { font-size: 1.9rem; margin-bottom: .25rem; }
+  h2 { font-size: 1.2rem; margin-top: 2.25rem; }
+  h3 { font-size: 1rem; margin-top: 1.5rem; margin-bottom: .35rem; }
+  .updated { color: #6b6b70; font-size: .9rem; }
+  .box { border-left: 4px solid #e0a052; background: #fff9f0; padding: 1rem 1.25rem; margin: 1.5rem 0; border-radius: 0 8px 8px 0; }
+  .box p { margin: 0 0 1rem; }
+  .box p:last-child { margin-bottom: 0; }
+  .box .lang { display: block; font-size: .75rem; letter-spacing: .06em; text-transform: uppercase;
+               color: #a06a20; margin-bottom: .15rem; }
+  .langlinks { font-size: .9rem; color: #6b6b70; margin-top: 2.5rem; }
+  a { color: #1e6fd2; }
+  @media (prefers-color-scheme: dark) {
+    body { color: #e8e8ea; background: #121214; }
+    .box { background: #241f16; }
+    .box .lang { color: #e0b070; }
+  }
+</style>
+</head>
+<body>
+
+<h1>Soporte de Aletra</h1>
+<p class="updated">Aletra — registrador multisensor para iPhone: mide, registra y exporta</p>
+
+<div class="box">
+  <p>
+    <span class="lang">Español</span>
+    <strong>Qué es Aletra y qué no es.</strong> Aletra registra lo que miden los sensores de
+    tu iPhone y le pone hora. No interpreta esos números ni te dice qué los ha causado.
+    <strong>No es un instrumento de medición certificado</strong>: las lecturas dependen de
+    los propios sensores del teléfono y de las condiciones del entorno.
+    <strong>No la uses para decisiones de seguridad o salud</strong>, para buscar cables o
+    tuberías antes de taladrar, ni para evaluar riesgos eléctricos o estructurales. Para eso,
+    el instrumento adecuado y un profesional.
+  </p>
+  <p>
+    <span class="lang">English</span>
+    <strong>What Aletra is, and what it is not.</strong> Aletra records what your iPhone's
+    sensors measure and timestamps it. It does not interpret those numbers and it does not
+    tell you what caused them. It is <strong>not a certified measuring instrument</strong>.
+    <strong>Do not use it for safety or health decisions</strong>, to look for wiring or pipes
+    before drilling, or to assess electrical or structural hazards.
+  </p>
+</div>
+
+<h2>Contacto</h2>
+<p>Escribe a <a href="mailto:rjm.softwaredevelopment@gmail.com">rjm.softwaredevelopment@gmail.com</a>
+con dudas, fallos o sugerencias. Para un fallo ayuda mucho incluir el modelo de iPhone, la
+versión de iOS, qué módulo estabas usando y qué hacías cuando ocurrió.</p>
+
+<h2>Preguntas frecuentes</h2>
+
+<h3>¿Cuánto cuesta?</h3>
+<p>Aletra es una app de pago con un único pago. Sin suscripciones, sin compras dentro de la
+app y sin versión premium: todas las funciones y todas las actualizaciones futuras están
+incluidas.</p>
+
+<h3>¿Necesita conexión o cuenta?</h3>
+<p>No. No hay registro ni cuenta de usuario, y la app no realiza ninguna petición de red.
+Funciona igual en modo avión, en un sótano o en mitad del campo.</p>
+
+<h3>Un módulo dice "No disponible"</h3>
+<p>Ese sensor no existe en tu dispositivo, o estás ejecutando la app en el simulador de iOS,
+donde no hay sensores físicos. La malla 3D del barrido necesita un iPhone con escáner
+LiDAR.</p>
+
+<h3>Un módulo dice "Permiso"</h3>
+<p>El permiso está denegado. En los Ajustes de la app hay una sección de Permisos con el
+estado del micrófono, la cámara, la brújula y las notificaciones, y un botón para concederlos
+o para abrir los Ajustes de iOS.</p>
+
+<h3>La lectura de EMF casi no se mueve, o las direcciones no aparecen</h3>
+<p>El medidor de EMF muestra la <em>desviación</em> sobre la línea base, no el campo
+absoluto: en reposo se queda cerca de cero a propósito y sube al acercarte a una fuente. Si
+la lista de direcciones se queda vacía es que falta el permiso de ubicación para la brújula;
+la propia pantalla lo dice y ofrece el acceso a Ajustes.</p>
+
+<h3>¿Por qué mi barrido sale todo del mismo color, o azul en una esquina y rojo en otra?</h3>
+<p>El color de un barrido es relativo a ese barrido: azul es el campo más bajo medido durante
+ese recorrido y rojo el más alto, y la leyenda bajo el mapa da los dos valores en µT. Si toda
+la habitación midió lo mismo, el barrido lo dice en vez de inventarse un degradado sobre el
+ruido del sensor.</p>
+
+<h3>He abierto un barrido antiguo y no tiene fotos ni habitación</h3>
+<p>Los barridos hechos antes de que esto existiera se guardaron sin la malla de la habitación
+y sin las fotos del recorrido. Eso ya no se puede recuperar; los nuevos incluyen las dos
+cosas.</p>
+
+<h3>La grabación se para al bloquear la pantalla</h3>
+<p>Activa "Continuar en segundo plano" en la tarjeta de sesión. Mantiene viva la sesión con
+la pantalla bloqueada usando el micrófono, y el indicador de micrófono queda visible mientras
+funciona. Viene desactivado porque gasta bastante más batería.</p>
+
+<h3>El reloj de la sesión corre pero no se registra nada</h3>
+<p>Empezar a registrar enciende los sensores que pueden medir sin pantalla. Si acaban todos
+parados, la tarjeta de sesión lo avisa en rojo y ofrece un botón para volver a encenderlos.
+Los que dependen de la cámara (luz y barrido) solo miden con su pantalla delante.</p>
+
+<h3>¿Las lecturas de 15–22 Hz son infrasonido de verdad?</h3>
+<p>Depende de tu micrófono, y la app se niega a suponerlo. En Ajustes hay un barrido de banda
+que reproduce tonos conocidos de 10 a 60 Hz y mide qué devuelve realmente la FFT, de modo que
+puedas saber si ese número es sonido o el ruido del propio micrófono. Hasta que lo hagas, la
+pantalla avisa de que la banda está sin verificar.</p>
+
+<h3>¿Qué es el modo demo?</h3>
+<p>Una serie sintética que alimenta las mismas pantallas que los sensores reales, para poder
+ver la app sin hardware. Todo lo que produce queda marcado DEMO, se excluye de las
+estadísticas y se declara en el CSV. En un iPhone real viene apagado.</p>
+
+<h3>¿Dónde están mis exportaciones?</h3>
+<p>En la app Archivos, en En mi iPhone &gt; Aletra: los CSV en la carpeta <em>CSV</em> y las
+grabaciones exportadas en <em>Audio &gt; Exportados</em>. Desde ahí las llevas a iCloud Drive,
+las mandas por correo o las abres en una hoja de cálculo. El almacén interno (eventos,
+sesiones, barridos) no se expone ahí a propósito: una edición a mano podría corromper tu
+registro.</p>
+
+<h3>El teléfono se calienta en una sesión larga</h3>
+<p>Aletra vigila el estado térmico y renuncia a los módulos que usan cámara antes de que iOS
+empiece a limitarlo todo. En Ajustes hay además un modo ahorro que hace lo mismo a demanda y
+un aviso cuando la batería baja del 20 %.</p>
+
+<h3>¿Cómo borro todo?</h3>
+<p>Los eventos, las sesiones, las grabaciones y los barridos se borran desde la propia app.
+Al desinstalarla se elimina todo lo guardado en el dispositivo. Consulta la
+<a href="privacy-policy-es.html">política de privacidad</a>.</p>
+
+<p class="langlinks"><a href="support.html">English version</a> ·
+<a href="privacy-policy-es.html">Política de privacidad</a></p>
+
+</body>
+</html>

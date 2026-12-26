@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aletra — Support</title>
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+         max-width: 46rem; margin: 0 auto; padding: 2rem 1.25rem 4rem;
+         line-height: 1.65; color: #1c1c1e; background: #fff; }
+  h1 { font-size: 1.9rem; margin-bottom: .25rem; }
+  h2 { font-size: 1.2rem; margin-top: 2.25rem; }
+  h3 { font-size: 1rem; margin-top: 1.5rem; margin-bottom: .35rem; }
+  .updated { color: #6b6b70; font-size: .9rem; }
+  .box { border-left: 4px solid #e0a052; background: #fff9f0; padding: 1rem 1.25rem; margin: 1.5rem 0; border-radius: 0 8px 8px 0; }
+  .box p { margin: 0 0 1rem; }
+  .box p:last-child { margin-bottom: 0; }
+  .box .lang { display: block; font-size: .75rem; letter-spacing: .06em; text-transform: uppercase;
+               color: #a06a20; margin-bottom: .15rem; }
+  .langlinks { font-size: .9rem; color: #6b6b70; margin-top: 2.5rem; }
+  a { color: #1e6fd2; }
+  @media (prefers-color-scheme: dark) {
+    body { color: #e8e8ea; background: #121214; }
+    .box { background: #241f16; }
+    .box .lang { color: #e0b070; }
+  }
+</style>
+</head>
+<body>
+
+<h1>Aletra Support</h1>
+<p class="updated">Aletra — a multisensor logger for iPhone: measure, record, export</p>
+
+<!--
+  El aviso de medida va en los DOS idiomas de la app, no solo en inglés.
+  El resto de la página se puede leer con un traductor; esto no: es lo que
+  dice para qué NO sirven las lecturas, y tiene que entenderlo cualquiera
+  que compre la app, en su idioma y sin intermediarios.
+-->
+<div class="box">
+  <p>
+    <span class="lang">English</span>
+    <strong>What Aletra is, and what it is not.</strong> Aletra records what your iPhone's
+    sensors measure and timestamps it. It does not interpret those numbers and it does not
+    tell you what caused them. It is <strong>not a certified measuring instrument</strong>:
+    readings depend on the phone's own sensors and on ambient conditions.
+    <strong>Do not use it for safety or health decisions</strong>, to look for wiring or pipes
+    before drilling, or to assess electrical or structural hazards. For any of that, use the
+    proper instrument and a qualified professional.
+  </p>
+  <p>
+    <span class="lang">Español</span>
+    <strong>Qué es Aletra y qué no es.</strong> Aletra registra lo que miden los sensores de
+    tu iPhone y le pone hora. No interpreta esos números ni te dice qué los ha causado.
+    <strong>No es un instrumento de medición certificado</strong>: las lecturas dependen de
+    los propios sensores del teléfono y de las condiciones del entorno.
+    <strong>No la uses para decisiones de seguridad o salud</strong>, para buscar cables o
+    tuberías antes de taladrar, ni para evaluar riesgos eléctricos o estructurales. Para eso,
+    el instrumento adecuado y un profesional.
+  </p>
+</div>
+
+<h2>Contact</h2>
+<p>Write to <a href="mailto:rjm.softwaredevelopment@gmail.com">rjm.softwaredevelopment@gmail.com</a>
+with questions, bugs or suggestions. For a bug it helps a lot to include your iPhone model,
+your iOS version, which module you were using and what you were doing when it happened.</p>
+
+<h2>Frequently asked questions</h2>
+
+<h3>How much does it cost?</h3>
+<p>Aletra is a paid app with a single, one-off payment. No subscriptions, no in-app
+purchases, no premium tier: every feature and every future update is included.</p>
+
+<h3>Does it need an internet connection or an account?</h3>
+<p>No. There is no sign-up and no user account, and the app makes no network requests at
+all. It works the same in airplane mode, in a basement or in the middle of nowhere.</p>
+
+<h3>A module says "Unavailable"</h3>
+<p>That sensor does not exist on your device, or you are running the app in the iOS
+Simulator, where physical sensors are not present. The survey's 3D mesh needs an iPhone with
+a LiDAR scanner.</p>
+
+<h3>A module says "Permission"</h3>
+<p>The permission was denied. Settings inside the app has a Permissions section that shows
+the state of the microphone, camera, compass and notifications, with a button to grant each
+one or to open iOS Settings.</p>
+
+<h3>The EMF reading barely moves, or the compass directions stay empty</h3>
+<p>The EMF gauge shows the <em>deviation</em> over the baseline, not the absolute field: at
+rest it sits near zero on purpose, and it rises as you approach a source. If the direction
+list stays empty, the compass has no location permission; the screen says so and offers a
+shortcut to Settings.</p>
+
+<h3>Why is my survey all one colour, or why is it blue in one corner and red in another?</h3>
+<p>The colour of a survey is relative to that survey: blue is the lowest field measured
+during that walk, red the highest, and the legend under the map gives both values in µT. If
+the whole room measured the same, the survey says so instead of inventing a gradient over
+sensor noise.</p>
+
+<h3>I opened an old survey and it has no photos and no room</h3>
+<p>Surveys made before version 1.0 shipped this were saved without the room mesh or the
+photos of the walk. Nothing can recover those; new surveys include both.</p>
+
+<h3>Recording stops when the screen locks</h3>
+<p>Turn on "Continue in background" on the session card. It keeps the session alive with the
+screen locked, using the microphone; the microphone indicator stays visible while it runs.
+It is off by default because it uses noticeably more battery.</p>
+
+<h3>The session clock is running but nothing is being recorded</h3>
+<p>Starting a session turns on the sensors that can measure without the screen. If they all
+end up stopped, the session card says so in red and offers a button to turn them back on.
+The camera-based ones (light, and the survey) only measure with their own screen in front.</p>
+
+<h3>Are the 15-22 Hz readings real infrasound?</h3>
+<p>That depends on your microphone, and the app refuses to guess. Settings has a band sweep
+that plays known tones from 10 to 60 Hz and measures what the FFT actually returns, so you
+can tell whether that number is sound or the microphone's own noise. Until you run it, the
+screen says the band is unverified.</p>
+
+<h3>What is Demo mode?</h3>
+<p>A synthetic series that drives the same screens as the real sensors, so you can explore
+the app without hardware. Everything it produces is tagged DEMO, excluded from statistics
+and declared in the CSV. On a real iPhone it is off by default.</p>
+
+<h3>Where are my exports?</h3>
+<p>In the Files app, under On My iPhone &gt; Aletra: CSV files in the <em>CSV</em> folder and
+exported recordings in <em>Audio &gt; Exportados</em>. From there you can move them to iCloud
+Drive, email them or open them in a spreadsheet. The app's internal store (events, sessions,
+surveys) is deliberately not exposed there, so a stray edit cannot corrupt your log.</p>
+
+<h3>The phone gets hot on a long session</h3>
+<p>Aletra watches the thermal state and gives up the camera-based modules before iOS starts
+throttling everything. Settings also has a battery saver that does the same on demand, and a
+warning below 20 % charge.</p>
+
+<h3>How do I delete everything?</h3>
+<p>Events, sessions, recordings and surveys can be deleted from inside the app. Uninstalling
+removes everything stored on the device. See the
+<a href="privacy-policy.html">privacy policy</a>.</p>
+
+<p class="langlinks"><a href="support-es.html">Versión en español</a> ·
+<a href="privacy-policy.html">Privacy policy</a></p>
+
+</body>
+</html>
